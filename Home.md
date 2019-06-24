@@ -3,9 +3,9 @@ _virtualenv ambiente_
   
 **Instalar Django e dependências:**  
 _pip install django_  
-_pip install Pillow_
-_pip install django-widget-tweaks_
-_pip install django-cleanup_
+_pip install Pillow_  
+_pip install django-widget-tweaks_  
+_pip install django-cleanup_  
 
 **Iniciar o virtualenv:**  
 _ambiente\Script\activate_  
