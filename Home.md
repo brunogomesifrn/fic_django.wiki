@@ -1,14 +1,14 @@
 **Criar o virtualenv:**  
 _virtualenv ambiente_  
   
+**Iniciar o virtualenv:**  
+_ambiente\Script\activate_  
+  
 **Instalar Django e dependências:**  
 _pip install django_  
 _pip install Pillow_  
 _pip install django-widget-tweaks_  
 _pip install django-cleanup_  
-
-**Iniciar o virtualenv:**  
-_ambiente\Script\activate_  
   
 **Clonar projeto:**  
 _git clone https://github.com/brunogomesifrn/fic_django.git_  
